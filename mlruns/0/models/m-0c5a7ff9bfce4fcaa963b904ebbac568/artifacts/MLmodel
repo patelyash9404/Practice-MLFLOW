@@ -1,0 +1,23 @@
+artifact_path: file:D:/Desktop/Placement Prep/MLOPS/practise/Practice-MLFLOW/mlruns/0/models/m-0c5a7ff9bfce4fcaa963b904ebbac568/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.1
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-0c5a7ff9bfce4fcaa963b904ebbac568
+model_size_bytes: 9681
+model_uuid: m-0c5a7ff9bfce4fcaa963b904ebbac568
+prompts: null
+run_id: 63eab696734c47dd966260b97fcc5f27
+utc_time_created: '2026-02-22 02:32:41.190456'
